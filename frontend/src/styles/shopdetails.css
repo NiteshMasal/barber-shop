@@ -1,0 +1,340 @@
+/* Shop Details Styles */
+.shop-details-page {
+  background: rgba(15, 23, 42, 0.7);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.shop-header {
+  background: linear-gradient(135deg, #0ea5e9 0%, #8b5cf6 60%, #0ea5e9 100%);
+  color: #e2e8f0;
+  padding: 2.2rem;
+}
+
+.shop-header h1 {
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.shop-header p {
+  opacity: 0.9;
+  margin-bottom: 1.4rem;
+}
+
+.shop-meta {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  color: #e2e8f0;
+}
+
+.shop-meta span {
+  opacity: 0.9;
+}
+
+.shop-content {
+  padding: 2rem;
+}
+
+.section {
+  margin-bottom: 2.4rem;
+}
+
+.section h2 {
+  margin-bottom: 1rem;
+  color: #e2e8f0;
+  font-size: 1.35rem;
+  letter-spacing: -0.01em;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.service-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(15, 23, 42, 0.85)
+  );
+  padding: 1.4rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+
+.service-card h4 {
+  color: #e2e8f0;
+  margin-bottom: 0.4rem;
+}
+
+.service-card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.service-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.price {
+  color: #34d399;
+  font-size: 1.05rem;
+}
+
+.barbers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.barber-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(15, 23, 42, 0.9)
+  );
+  padding: 1.4rem;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.barber-info h4 {
+  color: #e2e8f0;
+  margin-bottom: 0.35rem;
+}
+
+.barber-info p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.barber-info span {
+  color: #fbbf24;
+  font-weight: bold;
+}
+
+.book-btn {
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #34d399 0%, #22c55e 100%);
+  color: #0b1021;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+  box-shadow: 0 14px 32px rgba(52, 211, 153, 0.3);
+}
+
+.book-btn:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.review-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.04),
+    rgba(15, 23, 42, 0.85)
+  );
+  padding: 1.4rem;
+  border-radius: 14px;
+  border-left: 4px solid #fbbf24;
+  border-right: 1px solid rgba(255, 255, 255, 0.04);
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: #e2e8f0;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.35rem;
+}
+
+.rating {
+  color: #fbbf24;
+}
+
+@media (max-width: 1024px) {
+  .shop-header {
+    padding: 1.75rem;
+  }
+
+  .shop-content {
+    padding: 1.5rem;
+  }
+
+  .services-grid,
+  .barbers-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .shop-details-page {
+    border-radius: 14px;
+  }
+
+  .shop-header {
+    padding: 1.5rem;
+  }
+
+  .shop-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .shop-header p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+
+  .shop-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .shop-content {
+    padding: 1.25rem;
+  }
+
+  .section {
+    margin-bottom: 1.75rem;
+  }
+
+  .section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .services-grid,
+  .barbers-grid {
+    grid-template-columns: 1fr;
+    gap: 0.875rem;
+  }
+
+  .service-card {
+    padding: 1.2rem;
+    border-radius: 12px;
+  }
+
+  .service-card h4 {
+    font-size: 1rem;
+  }
+
+  .service-card p {
+    font-size: 0.9rem;
+  }
+
+  .barber-card {
+    padding: 1.2rem;
+    border-radius: 12px;
+  }
+
+  .barber-info h4 {
+    font-size: 1rem;
+  }
+
+  .barber-info p {
+    font-size: 0.9rem;
+  }
+
+  .book-btn {
+    padding: 0.65rem;
+    font-size: 0.9rem;
+  }
+
+  .review-card {
+    padding: 1.2rem;
+    border-radius: 12px;
+  }
+
+  .reviews-list {
+    gap: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-details-page {
+    border-radius: 12px;
+  }
+
+  .shop-header {
+    padding: 1.25rem;
+  }
+
+  .shop-header h1 {
+    font-size: 1.35rem;
+  }
+
+  .shop-header p {
+    font-size: 0.9rem;
+  }
+
+  .shop-meta {
+    font-size: 0.85rem;
+  }
+
+  .shop-content {
+    padding: 1rem;
+  }
+
+  .section {
+    margin-bottom: 1.5rem;
+  }
+
+  .section h2 {
+    font-size: 1.1rem;
+  }
+
+  .service-card,
+  .barber-card {
+    padding: 1rem;
+  }
+
+  .service-card h4,
+  .barber-info h4 {
+    font-size: 0.95rem;
+  }
+
+  .service-card p,
+  .barber-info p {
+    font-size: 0.85rem;
+  }
+
+  .price {
+    font-size: 1rem;
+  }
+
+  .book-btn {
+    padding: 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .review-card {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,147 @@
+/* Booking Page Styles */
+.booking-page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.booking-page h1 {
+  margin-bottom: 1.2rem;
+  color: #e2e8f0;
+  letter-spacing: -0.01em;
+}
+
+.booking-form {
+  background: rgba(15, 23, 42, 0.75);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.booking-form .form-group {
+  margin-bottom: 1.35rem;
+}
+
+.booking-form label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.booking-form select,
+.booking-form input {
+  width: 100%;
+  padding: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e2e8f0;
+  backdrop-filter: blur(6px);
+}
+
+.booking-form select:focus,
+.booking-form input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.2);
+}
+
+.booking-form .submit-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background: linear-gradient(135deg, #34d399 0%, #22c55e 100%);
+  color: #0b1021;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+  box-shadow: 0 16px 36px rgba(34, 197, 94, 0.3);
+}
+
+.booking-form .submit-btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.booking-form .submit-btn:disabled {
+  background: #475569;
+  color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .booking-page {
+    padding: 0 1rem;
+  }
+
+  .booking-page h1 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .booking-form {
+    padding: 1.5rem;
+    border-radius: 14px;
+  }
+
+  .booking-form .form-group {
+    margin-bottom: 1.2rem;
+  }
+
+  .booking-form label {
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .booking-form select,
+  .booking-form input {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .booking-form .submit-btn {
+    padding: 0.85rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-page {
+    padding: 0 0.75rem;
+  }
+
+  .booking-page h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .booking-form {
+    padding: 1.25rem;
+    border-radius: 12px;
+  }
+
+  .booking-form .form-group {
+    margin-bottom: 1rem;
+  }
+
+  .booking-form label {
+    font-size: 0.9rem;
+  }
+
+  .booking-form select,
+  .booking-form input {
+    padding: 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .booking-form .submit-btn {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+}
